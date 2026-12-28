@@ -71,6 +71,9 @@
 
 | 题号 | 题目 | 目录 |
 | ---: | --- | --- |
+| 62 | [不同路径](https://leetcode.cn/problems/unique-paths/) | [0062_unique_paths](./0062_unique_paths/) |
+| 63 | [不同路径 II](https://leetcode.cn/problems/unique-paths-ii/) | [0063_unique_paths_ii](./0063_unique_paths_ii/) |
+| 64 | [最小路径和](https://leetcode.cn/problems/minimum-path-sum/) | [0064_minimum_path_sum](./0064_minimum_path_sum/) |
 | 70 | [爬楼梯](https://leetcode.cn/problems/climbing-stairs/) | [0070_climbing_stairs](./0070_climbing_stairs/) |
 | 118 | [杨辉三角](https://leetcode.cn/problems/pascals-triangle/) | [0118_pascals_triangle](./0118_pascals_triangle/) |
 | 139 | [单词拆分](https://leetcode.cn/problems/word-break/) | [0139_word_break](./0139_word_break/) |
